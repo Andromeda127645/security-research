@@ -18,3 +18,7 @@
   - Missing Content Security Policy header
   - Session ID in the URL
 - An `/rest/admin/...` endpoint loaded without logging in — worth investigating later.
+![History](01-zap-history.png)
+![Request](02-zap-request.png)
+![Response](03-zap-response.png)
+![Alerts](04-zap-alerts.png)
