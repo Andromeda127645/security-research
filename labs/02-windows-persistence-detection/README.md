@@ -1,4 +1,4 @@
-# Day 2 — Windows logs: do it, then find it
+# Windows Persistence Detection: Do It, Then Find It
 
 ## Setup
 - Windows 11 Enterprise (evaluation) VM in VMware, local lab account
