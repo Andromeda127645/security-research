@@ -39,8 +39,8 @@ These are two of the most common ways attackers keep malware running after a reb
 ![4698](03-event-4698.png)
 
 **Failed logins (4625)**
-![4625 part 1](04a-event-4625.png)
-![4625 part 2](04b-event-4625.png)
+![4625 part 1](04-event-4625-1.png)
+![4625 part 2](04-event-4625-2.png)
 
 **Sysmon process creation (event 1)**
 ![Sysmon event 1](05-sysmon-event1.png)
