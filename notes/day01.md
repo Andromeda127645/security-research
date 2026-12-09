@@ -1,4 +1,4 @@
-# Day 1 — Lab setup
+# Lab Setup: Intercepting Web Traffic with ZAP and Juice Shop
 
 ## Built
 - Kali Linux VM (VMware Workstation Pro)
